@@ -44,6 +44,15 @@ Construo software rápido e local-first em uma máquina com **8 GB de RAM e GPU 
 | **[`dot-cortex`](https://github.com/scarabelotdev/dot-cortex)** | Python · TUI · Web | Guard RAM `1ms` | Daemon proativo local que executa pesquisas/fixes em background e entrega diffs revisáveis (`ok` / `nope`). |
 | **[`foundry-omega`](https://github.com/scarabelotdev/foundry-omega)** | Python · CDP · Worktrees | Gate visual `0-token` | Fábrica autônoma com verificação real de screenshots via Chromium CDP e Git worktrees sob firewall. |
 
+#### Engines, Gráficos & Demos 1-Clique no Navegador
+| Repositório | Stack | Destaque | O que faz |
+| :--- | :--- | :--- | :--- |
+| **[`wgpu-voxel-arpg-core`](https://github.com/scarabelotdev/wgpu-voxel-arpg-core)** | Rust · `wgpu` 24 · `cpal` | `60 FPS` na Intel HD 630 | Engine ARPG voxel modular em 4 crates com greedy meshing, vertex AO e rede co-op LZ4. |
+| **[`satisfying-physics-studio`](https://github.com/scarabelotdev/satisfying-physics-studio)** | WebGL2 · WebAudio | **[Demo ao Vivo ↗](https://scarabelotdev.github.io/satisfying-physics-studio/)** | Simulador procedural GPU + sintetizador harmônico com gravador vertical 9:16 embutido. |
+| **[`fractal-piano`](https://github.com/scarabelotdev/fractal-piano)** | HTML5 · WebAudio | **[Demo ao Vivo ↗](https://scarabelotdev.github.io/fractal-piano/)** | Instrumento fractal de Mandelbrot em 1 único arquivo HTML de 27 KB e zero dependências. |
+| **[`pixel-weapon-forge`](https://github.com/scarabelotdev/pixel-weapon-forge)** | Python · Pillow | `38/38` testes QA | Gerador procedural de armas 64×64 em pixel art com alpha binário e contorno 1px. |
+| **[`unity-8gb-webgl-pipeline`](https://github.com/scarabelotdev/unity-8gb-webgl-pipeline)** | PowerShell · C# · Python | `-j 1` anti-OOM | Pipeline Unity IL2CPP WebGL à prova de crash para máquinas de 8 GB RAM + pacote Itch.io. |
+
 ### Como a Stack Local se Conecta
 
 ```mermaid
@@ -65,4 +74,4 @@ CDP Visual Gatekeeper]
 
 ---
 
-**Outros canais:** [YouTube (@BarraModoCriativo)](https://www.youtube.com/@BarraModoCriativo) · [Itch.io — Grindalla Origin](https://cosma-apes-origin.itch.io/grindalla-origin) · [Todos os Repositórios](https://github.com/scarabelotdev?tab=repositories)
+**Outros canais:** [Portfólio (scarabelotdev.github.io)](https://scarabelotdev.github.io) · [YouTube (@BarraModoCriativo)](https://www.youtube.com/@BarraModoCriativo) · [Itch.io — Grindalla Origin](https://cosma-apes-origin.itch.io/grindalla-origin) · [Todos os Repositórios](https://github.com/scarabelotdev?tab=repositories)

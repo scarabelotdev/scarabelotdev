@@ -44,6 +44,15 @@
 | **[`dot-cortex`](https://github.com/scarabelotdev/dot-cortex)** | Python · TUI · Web | `1ms` 内存保护 | 主动式本地后台 AI 进程，自动执行受限任务并将可审阅 Diff 投递到 `ok` / `nope` 收件箱。 |
 | **[`foundry-omega`](https://github.com/scarabelotdev/foundry-omega)** | Python · CDP · Worktrees | `0-Token` 视觉门禁 | 多目标自治软件工厂，集成无头 Chromium CDP 真实截图门禁与权限隔离 Worktree。 |
 
+#### 引擎、图形与一键浏览器演示
+| 仓库 | 技术栈 | 亮点 | 简介 |
+| :--- | :--- | :--- | :--- |
+| **[`wgpu-voxel-arpg-core`](https://github.com/scarabelotdev/wgpu-voxel-arpg-core)** | Rust · `wgpu` 24 · `cpal` | Intel HD 630 稳跑 `60 FPS` | 纯 Rust 4 Crate 体素 ARPG 引擎，支持贪婪网格合并、顶点 AO 与 LZ4 联机。 |
+| **[`satisfying-physics-studio`](https://github.com/scarabelotdev/satisfying-physics-studio)** | WebGL2 · WebAudio | **[在线演示 ↗](https://scarabelotdev.github.io/satisfying-physics-studio/)** | 内置 9:16 竖屏录制的 WebGL2 引力粒子与 WebAudio 和声工作室。 |
+| **[`fractal-piano`](https://github.com/scarabelotdev/fractal-piano)** | HTML5 · WebAudio | **[在线演示 ↗](https://scarabelotdev.github.io/fractal-piano/)** | 仅 27 KB、零依赖单文件曼德勃罗分形网页乐器。 |
+| **[`pixel-weapon-forge`](https://github.com/scarabelotdev/pixel-weapon-forge)** | Python · Pillow | `38/38` 自动测试 | 程序化 64×64 像素武器生成器，严守二值 Alpha 与 1px 描边。 |
+| **[`unity-8gb-webgl-pipeline`](https://github.com/scarabelotdev/unity-8gb-webgl-pipeline)** | PowerShell · C# · Python | `-j 1` 防 OOM | 面向 8 GB 内存电脑的防崩溃 Unity IL2CPP WebGL 构建与 Itch.io 打包管线。 |
+
 ### 本地技术栈协作架构
 
 ```mermaid
@@ -65,4 +74,4 @@ CDP Visual Gatekeeper]
 
 ---
 
-**更多链接:** [YouTube (@BarraModoCriativo)](https://www.youtube.com/@BarraModoCriativo) · [Itch.io — Grindalla Origin](https://cosma-apes-origin.itch.io/grindalla-origin) · [全部仓库](https://github.com/scarabelotdev?tab=repositories)
+**更多链接:** [个人主页 (scarabelotdev.github.io)](https://scarabelotdev.github.io) · [YouTube (@BarraModoCriativo)](https://www.youtube.com/@BarraModoCriativo) · [Itch.io — Grindalla Origin](https://cosma-apes-origin.itch.io/grindalla-origin) · [全部仓库](https://github.com/scarabelotdev?tab=repositories)

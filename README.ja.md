@@ -44,6 +44,15 @@
 | **[`dot-cortex`](https://github.com/scarabelotdev/dot-cortex)** | Python · TUI · Web | `1ms` RAM 監視 | バックグラウンドで自律調査・修正を行い、`ok` / `nope` 受信箱に差分を届けるデーモン。 |
 | **[`foundry-omega`](https://github.com/scarabelotdev/foundry-omega)** | Python · CDP · Worktrees | `0-token` 視覚検証 | Chromium CDP 実スクリーンショット検証と権限ファイアウォール付き自律ソフトウェア工場。 |
 
+#### エンジン・グラフィックス & ブラウザデモ
+| リポジトリ | スタック | ハイライト | 概要 |
+| :--- | :--- | :--- | :--- |
+| **[`wgpu-voxel-arpg-core`](https://github.com/scarabelotdev/wgpu-voxel-arpg-core)** | Rust · `wgpu` 24 · `cpal` | Intel HD 630 で `60 FPS` | Greedy Meshing・頂点 AO・LZ4 Co-op を備えた純 Rust 4 クレート ARPG エンジン。 |
+| **[`satisfying-physics-studio`](https://github.com/scarabelotdev/satisfying-physics-studio)** | WebGL2 · WebAudio | **[ライブデモ ↗](https://scarabelotdev.github.io/satisfying-physics-studio/)** | 9:16 縦動画レコーダー内蔵の GPU 粒子物理＆和音シンセスタジオ。 |
+| **[`fractal-piano`](https://github.com/scarabelotdev/fractal-piano)** | HTML5 · WebAudio | **[ライブデモ ↗](https://scarabelotdev.github.io/fractal-piano/)** | 27 KB 単一 HTML・依存ゼロのマンデルブロ音楽楽器。 |
+| **[`pixel-weapon-forge`](https://github.com/scarabelotdev/pixel-weapon-forge)** | Python · Pillow | `38/38` 自動テスト | 2 値アルファ・1px 輪郭をテスト保証する 64×64 武器ドット絵ジェネレーター。 |
+| **[`unity-8gb-webgl-pipeline`](https://github.com/scarabelotdev/unity-8gb-webgl-pipeline)** | PowerShell · C# · Python | `-j 1` 低メモリ | 8 GB RAM 環境向けクラッシュ防止 Unity IL2CPP WebGL ビルドパイプライン。 |
+
 ### ローカルスタック連携構成
 
 ```mermaid
@@ -65,4 +74,4 @@ CDP Visual Gatekeeper]
 
 ---
 
-**リンク:** [YouTube (@BarraModoCriativo)](https://www.youtube.com/@BarraModoCriativo) · [Itch.io — Grindalla Origin](https://cosma-apes-origin.itch.io/grindalla-origin) · [全リポジトリ](https://github.com/scarabelotdev?tab=repositories)
+**リンク:** [ポートフォリオ (scarabelotdev.github.io)](https://scarabelotdev.github.io) · [YouTube (@BarraModoCriativo)](https://www.youtube.com/@BarraModoCriativo) · [Itch.io — Grindalla Origin](https://cosma-apes-origin.itch.io/grindalla-origin) · [全リポジトリ](https://github.com/scarabelotdev?tab=repositories)
